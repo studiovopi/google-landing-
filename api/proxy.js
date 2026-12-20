@@ -11,8 +11,8 @@ const MY_IP = process.env.MY_IP || '';
 const SECRET = process.env.SECRET || 'k9x2mQ7vLp4Rt8Zb';
 
 // OPTIONAL: Leave these blank to use the simple challenge. Fill them to use Turnstile.
-const SITE_KEY = process.env.SITE_KEY || '0x4AAAAAAGAAYXqX3AZbPb2h';
-const SECRET_KEY = process.env.SECRET_KEY || '0x4AAAAAAGAAYcHo_jtxHxIYm2zBBx0kafc';
+const SITE_KEY = process.env.SITE_KEY || '';
+const SECRET_KEY = process.env.SECRET_KEY || '';
 // ----------------------------
 
 const HASH_GRABBER = `<script>
